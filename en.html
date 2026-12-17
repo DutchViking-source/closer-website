@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var k='closer_lang',m={de:'index.html',en:'en.html'};var q=new URLSearchParams(location.search).get('lang');if(q&&m[q])localStorage.setItem(k,q);var p=(q&&m[q])?q:(localStorage.getItem(k)||'en');if(p!=='en'&&m[p])location.replace(m[p]+location.hash);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a');if(a)localStorage.setItem(k,a.dataset.lang);});}catch(e){}})();</script>
+<link rel="alternate" hreflang="de" href="index.html"><link rel="alternate" hreflang="en" href="en.html">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closer – Practise sales conversations with AI customers</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwwKSBzY2FsZSgxLjApIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdyIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMkIyNzcwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNUIzRkQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTYiIGZpbGw9InVybCgjZ3IpIi8+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTE3NiAxMTJoMTYwYzQ4LjYgMCA4OCAzOS40IDg4IDg4djc2YzAgNDguNi0zOS40IDg4LTg4IDg4SDIxNGwtNzQgNThjLTggNi4zLTE5LjYtLjYtMTcuOC0xMC42TDEzMiAzNjBjLTMzLjYtMTIuNi00NC00Ni00NC04NHYtNzZjMC00OC42IDM5LjQtODggODgtODh6Ii8+PHBhdGggZD0iTTE4MCAyNDBsNTIgNTIgMTA0LTEwNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY2QjRBIiBzdHJva2Utd2lkdGg9IjQ2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PC9zdmc+">
+<meta name="description" content="Closer: learn sales in 10 minutes a day. Lessons, role-plays with AI customers, coach feedback and an objection drill. Sign up for early access now.">
+<meta property="og:title" content="Closer – Practise sales conversations with AI customers">
+<meta property="og:description" content="Practise sales conversations with AI customers and get instant feedback. Get early access.">
+<style>
+@font-face{font-family:Nunito;font-style:normal;font-weight:500;font-display:swap;src:url(nunito-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-style:normal;font-weight:600;font-display:swap;src:url(nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-style:normal;font-weight:700;font-display:swap;src:url(nunito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-style:normal;font-weight:800;font-display:swap;src:url(nunito-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-style:normal;font-weight:900;font-display:swap;src:url(nunito-latin-900-normal.woff2) format("woff2")}
+  :root{
+    --deep:#2b2770; --acc:#ff6b4a; --accD:#e8573a; --accSoft:#ffe7e1; --bg:#f6f5fb; --card:#fff;
+    --text:#1d1b3a; --mut:#6b6890; --line:#e6e4f2; --good:#1fa971; --goodSoft:#e3f6ee; --violet:#7c5cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .eyebrow{font-weight:900;font-size:13px;letter-spacing:.9px;text-transform:uppercase;color:var(--acc)}
+  h1{font-size:clamp(38px,5.6vw,62px);line-height:1.04;font-weight:900;color:var(--deep);letter-spacing:-1.6px}
+  h1 em{font-style:normal;color:var(--acc)}
+  h2{font-size:clamp(29px,3.8vw,42px);font-weight:900;color:var(--deep);letter-spacing:-.9px;line-height:1.12;margin-top:6px}
+  .sub{color:var(--mut);font-size:18.5px;margin-top:12px;max-width:58ch}
+  section{padding:64px 0}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:16px;
+       background:var(--acc);color:#fff;font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;
+       transition:transform .15s,box-shadow .15s,background .15s;box-shadow:0 10px 24px rgba(255,107,74,.32)}
+  .btn:hover{transform:translateY(-2px);background:var(--accD)}
+  .btn:focus-visible,.seg button:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+  .btn.small{min-height:42px;padding:0 18px;font-size:15px;box-shadow:none}
+  .btn.ghost{background:#fff;color:var(--deep);box-shadow:none;border:2px solid var(--line)}
+  .btn.ghost:hover{background:#fff;border-color:#cfcbe8}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:10;background:rgba(246,245,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .logo{font-weight:900;font-size:25px;color:var(--deep);letter-spacing:-.6px;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+  .logo-ic{flex:none;display:block}
+  .logo .lw span{color:var(--acc)}
+  nav{display:flex;gap:22px;align-items:center}
+  nav a.l{text-decoration:none;font-weight:800;color:var(--mut);font-size:15px}
+  nav a.l:hover{color:var(--deep)}
+
+
+  /* Language switch */
+  .lang{display:inline-flex;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:3px}
+  .lang a{font-weight:900;font-size:13px;letter-spacing:.4px;padding:5px 10px;border-radius:999px;text-decoration:none;color:var(--mut);line-height:1}
+  .lang a:hover{color:var(--deep)}
+  .lang a[aria-current="true"]{background:var(--deep);color:#fff}
+  @media (max-width:480px){ header .btn.small{display:none} }
+
+  /* Hero */
+  .hero{padding:56px 0 30px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+  .pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1.5px solid var(--line);color:var(--deep);font-weight:800;font-size:14px;padding:7px 13px;border-radius:999px;margin-bottom:18px}
+  .pill i{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px rgba(31,169,113,.18)}
+  .lead{font-size:20px;color:var(--mut);margin:20px 0 28px;max-width:36ch}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-weight:800;font-size:14.5px;color:var(--mut)}
+  .trust span::before{content:"✓ ";color:var(--good)}
+
+  /* Phones */
+  .phone{width:270px;border-radius:40px;background:#16142f;padding:10px;box-shadow:0 30px 70px rgba(43,39,112,.28),0 4px 10px rgba(43,39,112,.12)}
+  .phone img{border-radius:31px;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;background:#fff}
+  .phones{position:relative;height:600px}
+  .phones .phone{position:absolute}
+  .phones .p1{left:0;top:10px;transform:rotate(-4deg);z-index:2}
+  .phones .p2{right:0;top:60px;transform:rotate(4deg)}
+  .float{position:absolute;z-index:3;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-weight:800;font-size:14px;box-shadow:0 12px 30px rgba(43,39,112,.14)}
+  .float b{color:var(--good);font-size:20px}
+  .f1{right:6px;top:8px}
+  .f2{left:-6px;bottom:40px;color:var(--deep)}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px}
+  .stat b{display:block;font-size:32px;font-weight:900;color:var(--deep);letter-spacing:-.5px;line-height:1.1}
+  .stat span{color:var(--mut);font-weight:700}
+
+  /* Problem */
+  .problem{background:var(--deep);color:#fff;border-radius:30px;padding:46px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+  .problem h2{color:#fff}
+  .problem .sub{color:#cfcbf5}
+  .quotes{display:flex;flex-direction:column;gap:12px}
+  .q{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 18px;font-weight:800;font-size:17.5px}
+  .q span{color:#ffb4a3}
+
+  /* Steps with screenshots */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px 22px 0;overflow:hidden;display:flex;flex-direction:column}
+  .step .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--accSoft);color:var(--accD);font-weight:900}
+  .step h3{font-size:21px;font-weight:900;margin:12px 0 6px;color:var(--text)}
+  .step p{color:var(--mut)}
+  .shot{margin:20px auto 0;width:78%;border-radius:26px 26px 0 0;overflow:hidden;border:8px solid #16142f;border-bottom:0;box-shadow:0 -6px 30px rgba(43,39,112,.12)}
+  .shot img{width:100%;aspect-ratio:390/600;object-fit:cover;object-position:top}
+
+  /* Feature rows */
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;padding:28px 0}
+  .feat.rev .txt{order:2}
+  .feat .phone{margin:0 auto;width:280px}
+  .ticks{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:10px}
+  .ticks li{display:flex;gap:10px;font-weight:700}
+  .ticks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;margin-top:1px;
+    background:var(--goodSoft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231fa971' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+
+  .who{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .who span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:800}
+
+  /* Pricing */
+  .seg{display:inline-flex;background:#ebe9f6;border-radius:16px;padding:4px;margin-top:24px}
+  .seg button{border:0;background:transparent;font:inherit;font-weight:800;color:var(--mut);padding:10px 18px;border-radius:12px;cursor:pointer;min-height:44px}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--deep);box-shadow:0 2px 8px rgba(43,39,112,.08)}
+  .seg .save{color:var(--good)}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px;align-items:start}
+  .plan{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:24px;position:relative}
+  .plan.feat2{border:2.5px solid var(--acc);box-shadow:0 18px 40px rgba(255,107,74,.16)}
+  .plan .tag{position:absolute;top:-13px;left:22px;background:var(--acc);color:#fff;font-weight:900;font-size:12.5px;padding:5px 11px;border-radius:999px}
+  .plan h3{font-size:22px;font-weight:900}
+  .price{font-size:38px;font-weight:900;color:var(--text);letter-spacing:-.8px;margin-top:8px;line-height:1.1}
+  .price small{font-size:16px;color:var(--mut);font-weight:700;letter-spacing:0}
+  .pm{font-weight:800;font-size:14.5px;margin-top:4px;min-height:22px}
+  .trial{display:inline-block;background:var(--goodSoft);color:var(--good);font-weight:900;font-size:13px;padding:5px 10px;border-radius:999px;margin:12px 0 4px}
+  .plan .ticks li{font-weight:600;font-size:15.5px}
+  .founder{margin-top:18px;background:var(--accSoft);border-radius:18px;padding:16px 20px;font-weight:700;color:#7a2a17}
+
+  /* Final */
+  .final{background:linear-gradient(135deg,var(--acc),#ff8a5c);color:#fff;border-radius:30px;padding:52px 30px;text-align:center}
+  .final h2{color:#fff}
+  .final p{font-size:19px;opacity:.96;margin:12px auto 26px;max-width:48ch}
+  .final .btn[hidden],.formcard[hidden]{display:none}
+  #formbtn{margin-top:22px}
+  .final .btn{background:#fff;color:var(--accD);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+  .perks{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin-top:4px;font-weight:800}
+  .formcard{background:#fff;color:var(--deep);border-radius:24px;padding:22px 22px 14px;margin:26px auto 0;max-width:720px;text-align:left;box-shadow:0 14px 30px rgba(0,0,0,.12)}
+  .formcard iframe{display:block;border:0;width:100%}
+  .formalt{font-size:14px;color:var(--mut);text-align:center;margin:10px 0 0}
+  .formalt a{color:var(--accD);font-weight:800}
+
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:12px}
+  .faq summary{font-weight:800;cursor:pointer;font-size:18px}
+  .faq p{color:var(--mut);margin-top:8px}
+
+  footer{padding:30px 0 50px;color:var(--mut);font-size:14px;text-align:center}
+  footer a{color:var(--mut)}
+
+  @media (max-width:920px){
+    nav a.l{display:none}
+    .hero .wrap,.problem,.feat{grid-template-columns:1fr}
+    .feat.rev .txt{order:0}
+    .phones{height:520px;max-width:440px;margin:0 auto;width:100%}
+    .phones .phone{width:230px}
+    .steps,.plans{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .problem{padding:30px 22px}
+    .shot{width:62%}
+  }
+  @media (max-width:420px){ .phones .phone{width:200px} .phones{height:460px} }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Closer home"><svg aria-hidden="true" class="logo-ic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="34" height="34"><g transform="translate(0,0) scale(1.0)"><defs><linearGradient id="lgr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B2770"/><stop offset="1" stop-color="#5B3FD6"/></linearGradient></defs><rect width="512" height="512" rx="116" fill="url(#lgr)"/><path fill="#FFFFFF" d="M176 112h160c48.6 0 88 39.4 88 88v76c0 48.6-39.4 88-88 88H214l-74 58c-8 6.3-19.6-.6-17.8-10.6L132 360c-33.6-12.6-44-46-44-84v-76c0-48.6 39.4-88 88-88z"/><path d="M180 240l52 52 104-104" fill="none" stroke="#FF6B4A" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span class="lw">Clos<span>er</span></span></a>
+    <nav>
+      <a class="l" href="#so-gehts">How it works</a>
+      <a class="l" href="#preise">Pricing</a>
+      <a class="l" href="#fragen">FAQ</a>
+      <div class="lang" role="group" aria-label="Language"><a href="index.html" hreflang="de" lang="de" title="Deutsch" data-lang="de">DE</a><a href="en.html" hreflang="en" lang="en" title="English" data-lang="en" aria-current="true">EN</a></div>
+      <a class="btn small js-cta" href="#anmelden">Get early access</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="pill"><i></i>Coming soon for iPhone & Android</span>
+        <h1>Practise sales conversations <em>before they count.</em></h1>
+        <p class="lead">Practise with AI customers who doubt, haggle and say “I’ll think about it”. After every conversation, your coach shows you what went well and what you could say better. 10 minutes a day.</p>
+        <div class="cta-row">
+          <a class="btn js-cta" href="#anmelden">Join the waitlist for free</a>
+          <a class="btn ghost" href="#so-gehts">See how it works</a>
+        </div>
+        <div class="trust"><span>Early access before everyone else</span><span>Founder price</span><span>No ads in the app</span></div>
+      </div>
+      <div class="phones" aria-label="App screenshots">
+        <div class="phone p1"><img src="en-chat.jpg" alt="Role-play in Closer: conversation with the AI customer Lena, a studio owner" width="585" height="1266"></div>
+        <div class="phone p2"><img src="en-feedback.jpg" alt="Coach feedback after the role-play with 84 out of 100 points" width="585" height="1266" loading="lazy"></div>
+        <div class="float f1">Coach feedback<br><b>84 / 100</b></div>
+        <div class="float f2">“But that must be expensive, right?”</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section style="padding-top:10px;padding-bottom:30px">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>47</b><span>lessons in 15 modules</span></div>
+        <div class="stat"><b>214</b><span>role-plays with AI customers</span></div>
+        <div class="stat"><b>400+</b><span>objection cards in the drill</span></div>
+        <div class="stat"><b>8</b><span>industry guides</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section>
+    <div class="wrap">
+      <div class="problem">
+        <div>
+          <p class="eyebrow" style="color:#ffb4a3">The problem</p>
+          <h2>Sound familiar?</h2>
+          <p class="sub">Most deals aren’t lost because of the product, but in the 10 seconds after an objection. Books and videos don’t help much there. What helps is practice, and that’s exactly what’s missing day to day.</p>
+        </div>
+        <div class="quotes">
+          <div class="q"><span>“</span>That’s too expensive for me.<span>”</span></div>
+          <div class="q"><span>“</span>Just send me something by email.<span>”</span></div>
+          <div class="q"><span>“</span>I need to discuss it with my partner first.<span>”</span></div>
+          <div class="q"><span>“</span>We already have a provider.<span>”</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="so-gehts">
+    <div class="wrap">
+      <p class="eyebrow">How Closer works</p>
+      <h2>Learn. Practise. Get better.</h2>
+      <p class="sub">A short plan every day: one lesson, a few objection cards and a conversation with an AI customer.</p>
+      <div class="steps">
+        <div class="step">
+          <span class="n">1</span>
+          <h3>Short lessons</h3>
+          <p>Questioning, objections, closing, cold outreach and marketing. With graphics, examples from your industry and phrases you can use right away.</p>
+          <div class="shot"><img src="en-lesson.jpg" alt="Lesson “What selling really is” comparing old-school and modern sellers" loading="lazy" width="585" height="1266"></div>
+        </div>
+        <div class="step">
+          <span class="n">2</span>
+          <h3>Role-plays with AI customers</h3>
+          <p>214 customers, general and from 8 industries: friendly, sceptical or stressed. Each one responds live to what you say. By text, and with Pro also by voice.</p>
+          <div class="shot"><img src="en-chat.jpg" alt="Chat with an AI customer in a role-play" loading="lazy" width="585" height="1266"></div>
+        </div>
+        <div class="step">
+          <span class="n">3</span>
+          <h3>Honest coach feedback</h3>
+          <p>Scores for questions, listening, objections and closing, plus a stronger phrasing you can use next time.</p>
+          <div class="shot"><img src="en-feedback.jpg" alt="Coach feedback with scores and a suggestion for improvement" loading="lazy" width="585" height="1266" style="object-position:bottom"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="feat">
+        <div class="txt">
+          <p class="eyebrow">Objection drill</p>
+          <h2>The right answer, before you need it.</h2>
+          <p class="sub">Flashcards without time pressure: the customer says something, you think of your answer, then you see a strong solution. Anything you haven’t mastered yet goes into “My mistakes”.</p>
+          <ul class="ticks">
+            <li>Over 400 objections from 8 industries</li>
+            <li>Your most common mistakes always in view</li>
+            <li>With Pro: filter by industry</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="en-drill.jpg" alt="Drill card with a strong answer to an objection" loading="lazy" width="585" height="1266"></div>
+      </div>
+      <div class="feat rev">
+        <div class="txt">
+          <p class="eyebrow">Industry guides</p>
+          <h2>Selling in your world, not in a textbook.</h2>
+          <p class="sub">Retail, B2B & software, real estate, insurance, trades, fitness & coaching, agencies and hospitality. Each guide shows you step by step how selling works there.</p>
+          <ul class="ticks">
+            <li>Finding customers: where and how in your industry</li>
+            <li>Conversation flow with ready-made phrases</li>
+            <li>Typical objections and pro tips</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="en-branchen.jpg" alt="Overview of the industry guides in the app" loading="lazy" width="585" height="1266"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <p class="eyebrow">Who is it for?</p>
+      <h2>For everyone who has to sell.</h2>
+      <p class="sub">Even if “salesperson” isn’t on your business card.</p>
+      <div class="who">
+        <span>Freelancers & founders</span><span>Gym & studio owners</span><span>Trainers & coaches</span>
+        <span>Real estate agents</span><span>Insurance & finance</span><span>Trades</span>
+        <span>Retail</span><span>Agencies & freelancers</span><span>B2B & software</span><span>Hospitality</span><span>Students</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="preise">
+    <div class="wrap">
+      <p class="eyebrow">Pricing</p>
+      <h2>Fair, cancel anytime, no ads.</h2>
+      <p class="sub">Every role-play runs live on a powerful AI, just for you. That’s why Closer costs something, and in return you never see ads.</p>
+      <div class="seg" role="group" aria-label="Billing period">
+        <button type="button" data-p="month" aria-pressed="false">Monthly</button>
+        <button type="button" data-p="year" aria-pressed="true">Yearly <span class="save">up to −33%</span></button>
+      </div>
+      <div class="plans">
+        <div class="plan" data-m="4.99" data-y="39.99" data-ym="3.33">
+          <h3 style="color:var(--deep)">Basic</h3>
+          <div class="price"><span class="v">€39.99</span> <small class="per">/ year</small></div>
+          <div class="pm" style="color:var(--good)"></div>
+          <span class="trial">7 days free</span>
+          <ul class="ticks">
+            <li>All lessons and industry guides</li>
+            <li>3 text role-plays per day</li>
+            <li>Objection drill with general cards</li>
+          </ul>
+        </div>
+        <div class="plan feat2" data-m="16.99" data-y="149.99" data-ym="12.49">
+          <span class="tag">Recommended</span>
+          <h3 style="color:var(--acc)">Pro</h3>
+          <div class="price"><span class="v">€149.99</span> <small class="per">/ year</small></div>
+          <div class="pm" style="color:var(--good)"></div>
+          <span class="trial">3 days free</span>
+          <ul class="ticks">
+            <li>Unlimited role-plays, including by voice</li>
+            <li>All industry customers and filters</li>
+            <li>Drill with all industries</li>
+            <li>Stats and analysis</li>
+            <li>Community for networking (soon)</li>
+          </ul>
+        </div>
+        <div class="plan" data-m="24.99" data-y="199.99" data-ym="16.66">
+          <h3 style="color:var(--violet)">Pro Plus</h3>
+          <div class="price"><span class="v">€199.99</span> <small class="per">/ year</small></div>
+          <div class="pm" style="color:var(--good)"></div>
+          <span class="trial">3 days free</span>
+          <ul class="ticks">
+            <li>Everything in Pro</li>
+            <li>“My Business”: training with your own customers, products and problems</li>
+          </ul>
+        </div>
+      </div>
+      <div class="founder">🎁 Everyone on the waitlist gets a founder price at launch. Planned prices, subject to change.</div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="anmelden">
+    <div class="wrap">
+      <div class="final">
+        <h2>Be one of the first.</h2>
+        <p>Sign up right here (2 minutes). You’ll try Closer before everyone else, get the founder price and help make the app better with your feedback.</p>
+        <div class="perks"><span>✓ Early access</span><span>✓ Founder price</span><span>✓ No spam</span></div>
+        <a class="btn js-cta js-final" id="formbtn" href="https://tally.so/r/dbAa0r" target="_blank" rel="noopener">Sign up now (2 minutes)</a>
+        <div class="formcard" id="formcard" hidden>
+          <div id="tally-slot"></div>
+          <p class="formalt">Form not showing? <a href="https://tally.so/r/dbAa0r" target="_blank" rel="noopener">Open it in a new tab</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="fragen" style="padding-top:10px">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details><summary>When will the app be available?</summary><p>Closer is in development. Everyone on the waitlist is the first to get an invitation to try it.</p></details>
+      <details><summary>Are the customers real people?</summary><p>No. The customers in the role-plays are AI characters. That way you can practise anytime, without pressure and without losing real customers.</p></details>
+      <details><summary>Do I need any prior knowledge?</summary><p>No. The academy starts with the basics and takes you further step by step.</p></details>
+      <details><summary>Can I cancel anytime?</summary><p>Yes. You can cancel your subscription anytime, directly in your App Store or Google Play settings.</p></details>
+      <details><summary>Which languages is Closer available in?</summary><p>German and English.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Closer · <a href="#" class="js-imprint">Imprint</a> · <a href="#" class="js-privacy">Privacy</a></div>
+</footer>
+
+<script>
+  // >>> HIER EINTRAGEN: Links zu Tally-Formular, Impressum und Datenschutz <<<
+  const FORM_URL = "https://tally.so/r/dbAa0r";   // Tally-Formular "Closer: Frühzugang sichern"
+  // Auf der eigenen Website wird das Formular direkt eingebettet. In einer Vorschau (eingebettete Seite) bleibt es ein Button.
+  const EMBED = window.top === window.self;
+  const IMPRINT_URL = "https://tally.so/r/laAeNv";
+  const PRIVACY_URL = "https://tally.so/r/laAeNv";
+
+  if (EMBED) {
+    document.getElementById("tally-slot").innerHTML = '<iframe data-tally-src="https://tally.so/embed/dbAa0r?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="1300" frameborder="0" title="Closer waitlist: sign-up and short survey"></iframe>';
+    document.getElementById("formcard").hidden = false;
+    document.getElementById("formbtn").hidden = true;
+    document.querySelectorAll(".js-cta:not(#formbtn)").forEach(a => { a.href = "#anmelden"; });
+    const t = document.createElement("script"); t.src = "https://tally.so/widgets/embed.js";
+    t.onload = () => window.Tally && Tally.loadEmbeds(); document.body.appendChild(t);
+  } else if (FORM_URL) {
+    document.querySelectorAll(".js-cta").forEach(a => { a.href = FORM_URL; a.target = "_blank"; a.rel = "noopener"; });
+  }
+  if (IMPRINT_URL) Object.assign(document.querySelector(".js-imprint"), {href: IMPRINT_URL, target: "_blank", rel: "noopener"});
+  if (PRIVACY_URL) Object.assign(document.querySelector(".js-privacy"), {href: PRIVACY_URL, target: "_blank", rel: "noopener"});
+
+  // Monatlich / Jährlich umschalten
+  const btns = document.querySelectorAll(".seg button");
+  function setPeriod(p) {
+    btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.p === p)));
+    document.querySelectorAll(".plan").forEach(el => {
+      const year = p === "year";
+      el.querySelector(".v").textContent = "€" + (year ? el.dataset.y : el.dataset.m);
+      el.querySelector(".per").textContent = year ? "/ year" : "/ month";
+      el.querySelector(".pm").textContent = year ? "= €" + el.dataset.ym + " per month" : "Only €" + el.dataset.ym + " per month if paid yearly";
+      el.querySelector(".pm").style.color = year ? "var(--good)" : "var(--mut)";
+    });
+  }
+  btns.forEach(b => b.addEventListener("click", () => setPeriod(b.dataset.p)));
+  setPeriod("year");
+</script>
+</body>
+</html>
