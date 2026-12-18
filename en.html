@@ -74,14 +74,21 @@
   /* Phones */
   .phone{width:270px;border-radius:40px;background:#16142f;padding:10px;box-shadow:0 30px 70px rgba(43,39,112,.28),0 4px 10px rgba(43,39,112,.12)}
   .phone img{border-radius:31px;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;background:#fff}
-  .phones{position:relative;height:600px}
-  .phones .phone{position:absolute}
-  .phones .p1{left:0;top:10px;transform:rotate(-4deg);z-index:2}
-  .phones .p2{right:0;top:60px;transform:rotate(4deg)}
-  .float{position:absolute;z-index:3;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-weight:800;font-size:14px;box-shadow:0 12px 30px rgba(43,39,112,.14)}
-  .float b{color:var(--good);font-size:20px}
-  .f1{right:6px;top:8px}
-  .f2{left:-6px;bottom:40px;color:var(--deep)}
+  .phones{position:relative;height:640px}
+  .phones::before{content:"";position:absolute;inset:30px 0 10px 10px;border-radius:50%;background:radial-gradient(closest-side,rgba(124,92,255,.2),rgba(255,107,74,.08) 62%,transparent);z-index:0}
+  .phones .phone{position:absolute;z-index:1}
+  .phones .p1{left:8%;top:0}
+  .fb{position:absolute;z-index:2;right:0;bottom:36px;width:270px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 18px 16px;box-shadow:0 24px 60px rgba(43,39,112,.22),0 3px 8px rgba(43,39,112,.08)}
+  .fb-top{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+  .fb-t{font-weight:900;color:var(--deep);font-size:15px;white-space:nowrap}
+  .fb-s{font-weight:900;color:var(--good);font-size:30px;line-height:1}
+  .fb-s small{font-size:14px;color:var(--mut);font-weight:800;margin-left:2px}
+  .fb-row{display:grid;grid-template-columns:78px 1fr 14px;align-items:center;gap:10px;font-size:13px;font-weight:800;color:var(--mut);margin:7px 0}
+  .fb-row i{display:block;height:8px;border-radius:99px;background:var(--line);position:relative;overflow:hidden}
+  .fb-row i::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:99px;background:linear-gradient(90deg,var(--violet),var(--acc))}
+  .fb-row b{color:var(--deep);text-align:right}
+  .fb-tip{margin:12px 0 0;padding:10px 12px;border-radius:14px;background:var(--accSoft);font-size:13px;line-height:1.4;color:var(--deep);font-weight:700}
+  .fb-tip span{color:var(--accD);font-weight:900}
 
   /* Stats */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
@@ -159,14 +166,16 @@
     nav a.l{display:none}
     .hero .wrap,.problem,.feat{grid-template-columns:1fr}
     .feat.rev .txt{order:0}
-    .phones{height:520px;max-width:440px;margin:0 auto;width:100%}
-    .phones .phone{width:230px}
+    .phones{height:540px;max-width:460px;margin:0 auto;width:100%}
+    .phones .phone{width:220px}
+    .phones .p1{left:4%}
+    .fb{width:236px;bottom:20px;padding:14px}
     .steps,.plans{grid-template-columns:1fr}
     .stats{grid-template-columns:repeat(2,1fr)}
     .problem{padding:30px 22px}
     .shot{width:62%}
   }
-  @media (max-width:420px){ .phones .phone{width:200px} .phones{height:460px} }
+  @media (max-width:420px){ .phones .phone{width:180px} .phones{height:420px} .phones .p1{left:0} .fb{width:200px;bottom:10px;padding:12px} .fb-row{grid-template-columns:62px 1fr 12px;font-size:11.5px;gap:7px} .fb-tip{font-size:11.5px} .fb-s{font-size:24px} }
   @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -200,9 +209,14 @@
       </div>
       <div class="phones" aria-label="App screenshots">
         <div class="phone p1"><img src="en-chat.jpg" alt="Role-play in Closer: cold call to the AI customer Mr Weber, who runs a painting company" width="585" height="1266"></div>
-        <div class="phone p2"><img src="en-feedback.jpg" alt="Coach feedback after the role-play with 88 out of 100 points" width="585" height="1266" loading="lazy"></div>
-        <div class="float f1">Coach feedback<br><b>88 / 100</b></div>
-        <div class="float f2">“I really don’t have time.”</div>
+        <div class="fb" role="img" aria-label="Coach feedback: 88 out of 100 points">
+          <div class="fb-top"><span class="fb-t">Coach feedback</span><span class="fb-s">88<small>/100</small></span></div>
+          <div class="fb-row"><span>Questions</span><i style="--w:90%"></i><b>9</b></div>
+          <div class="fb-row"><span>Listening</span><i style="--w:90%"></i><b>9</b></div>
+          <div class="fb-row"><span>Objections</span><i style="--w:80%"></i><b>8</b></div>
+          <div class="fb-row"><span>Closing</span><i style="--w:90%"></i><b>9</b></div>
+          <p class="fb-tip"><span>Stronger:</span> “How many evenings a week do you spend on quotes right now?”</p>
+        </div>
       </div>
     </div>
   </section>
